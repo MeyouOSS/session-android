@@ -645,7 +645,6 @@
     <string name="messages">Zprávy</string>
     <string name="minimize">Minimalizovat</string>
     <string name="next">Další</string>
-    <string name="nicknameDescription">Vyberte přezdívku pro <b>{name}</b>. Tato přezdívka se vám zobrazí ve vašich 1-1 a skupinových konverzacích.</string>
     <string name="nicknameEnter">Zadejte přezdívku</string>
     <string name="nicknameErrorShorter">Zadejte prosím kratší přezdívku</string>
     <string name="nicknameRemove">Odstranit přezdívku</string>
